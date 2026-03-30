@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(#014652, #00c8cf);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    background-image: url(/images/background\ header.jpg);
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    position: sticky;
+    font-weight: bold;
+    background-color: #005f70;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+}
+
+nav ul li {
+    transition: 10s;
+    margin: 0 70px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-left: 450px;
+    margin-right: 450px;
+}
+
+section#inicio {
+    margin-bottom: 200px;
+    line-height: 1.8;
+}
+
+section#certificaciones {
+    margin-bottom: 200px;
+}
+
+.ul-certi {
+    line-height: 2;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+section#contacto {
+    margin-top: 200px;
+}
+
+.img-presentacion {
+    margin-right: 8px;
+    border: 3px solid rgb(40, 0, 113);
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    float: left;
+}
+
+.lista-pr {
+    margin-bottom: 30px;
+}
+
+.contenido {
+    margin-right: 450px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icono {
+    width: 80px;
+    height: 80px;
+}
+
+.anchor {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
